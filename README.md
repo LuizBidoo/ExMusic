@@ -150,6 +150,15 @@ live_loop :sn_dolf do
   end
 end
 ```
+## Exemplos sonoros
+
+Exemplos gerados pela ExMusic (pasta [`midia/`](midia)):
+
+- [demo](midia/demo.wav) — exemplo do manual
+- [rock_simples](midia/rock_simples.wav) — estudo de caso
+- [house_exemplo](midia/house_exemplo.wav) — música de teste
+- [runtime_demo](midia/runtime_demo.wav) — criação via API de runtime
+- [edicao_ao_vivo](midia/edicao_ao_vivo.mp4) — edição ao vivo (vídeo)
 
 ## Limitações conhecidas
 
